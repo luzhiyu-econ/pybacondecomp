@@ -9,3 +9,4 @@ build/
 venv/
 .env
 *.zip
+.DS_Store

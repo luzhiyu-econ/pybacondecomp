@@ -207,7 +207,7 @@ Scatter plot of 2×2 estimates vs. weights, by comparison type.
 
 The following results were produced on a synthetic staggered DiD panel (50 states × 9 years, 4 treatment cohorts: 2001/2003/2005/2007, 14 never-treated states; seed = 42) and cross-validated against Stata's `bacondecomp` v1.0.5.
 
-The data and Stata do-file are available in `bacon_stata_verify.zip`.
+The data and Stata do-file are available in [`tests/stata_verify/`](tests/stata_verify/).
 
 ### Branch 1 — no controls, no ddetail
 
