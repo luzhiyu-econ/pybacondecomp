@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pybecondecomp"
+version = "0.1.0"
+description = "Python replication of Stata's bacondecomp command — Goodman-Bacon (2021) decomposition of TWFE DiD estimators"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "luzhiyu-econ", email = "zhiyu.lu.econ@icloud.com" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pyfixest",
+    "pandas",
+    "numpy",
+    "joblib",
+    "tqdm",
+    "matplotlib",
+]
+
+[project.urls]
+Homepage = "https://github.com/luzhiyu-econ/pybecondecomp"
+Repository = "https://github.com/luzhiyu-econ/pybecondecomp"
+Issues = "https://github.com/luzhiyu-econ/pybecondecomp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pybecondecomp"]
