@@ -9,7 +9,7 @@ A Python implementation of the Goodman-Bacon (2021) decomposition, which express
 ## Installation
 
 ```bash
-pip install pybecondecomp
+pip install pybacondecomp
 ```
 
 **Dependencies:** `numpy`, `pandas`, `pyfixest` ≥ 0.25  
@@ -80,7 +80,7 @@ The Stata implementation this port is based on:
 
 ```python
 import pandas as pd
-from pybecondecomp import bacondecomp
+from pybacondecomp import bacondecomp
 
 result = bacondecomp(
     df,
@@ -98,7 +98,7 @@ print(result.two_by_two)    # every 2×2 DiD comparison
 ### ddetail mode — split Early vs. Late
 
 ```python
-from pybecondecomp import bacondecomp
+from pybacondecomp import bacondecomp
 
 result = bacondecomp(df, y="outcome", tr="treat",
                      unit="state", time="year",
@@ -108,7 +108,7 @@ result = bacondecomp(df, y="outcome", tr="treat",
 ### Controlled decomposition (FWL)
 
 ```python
-from pybecondecomp import bacondecomp
+from pybacondecomp import bacondecomp
 
 result = bacondecomp(df, y="outcome", tr="treat",
                      unit="state", time="year",
@@ -118,7 +118,7 @@ result = bacondecomp(df, y="outcome", tr="treat",
 ### Parallel execution
 
 ```python
-from pybecondecomp import bacondecomp
+from pybacondecomp import bacondecomp
 
 result = bacondecomp(df, y="outcome", tr="treat",
                      unit="state", time="year",
@@ -128,7 +128,7 @@ result = bacondecomp(df, y="outcome", tr="treat",
 ### Plot
 
 ```python
-from pybecondecomp import bacon_plot
+from pybacondecomp import bacon_plot
 
 fig = bacon_plot(result)
 fig.savefig("bacon.png", dpi=150)
@@ -137,7 +137,7 @@ fig.savefig("bacon.png", dpi=150)
 ### Stata-style interface
 
 ```python
-from pybecondecomp import bacondecomp_stata
+from pybacondecomp import bacondecomp_stata
 
 result = bacondecomp_stata(df, "outcome treat log_income unemp_rate",
                            unit="state", time="year")
@@ -248,5 +248,4 @@ All three branches replicate Stata output to at least 5 significant figures.
 
 ## License
 
-CC0 1.0 Universal — see [LICENSE](LICENSE).  
-This package is a derivative of the Stata `bacondecomp` command, which is also released under CC0 1.0 Universal (Goodman-Bacon, Goldring & Nichols, 2022).
+MIT — see [LICENSE](LICENSE).

@@ -14,7 +14,7 @@ Reference:
     Goodman-Bacon, Andrew. (2019). "Difference-in-Differences with Variation
     in Treatment Timing." NBER Working Paper No. 25018.
 
-License: CC0 1.0 Universal
+License: MIT
 """
 
 import warnings
